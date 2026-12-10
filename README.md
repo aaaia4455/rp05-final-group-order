@@ -2,24 +2,24 @@
 
 ## About
 
-Group Order Split checks the rules for students and friends placing a group order from an online store so the group size, minimum total, and delivery split are handled properly.
+A rule checker for students placing group orders online.
 
 ## How to use it
 
-1. put in the number of people and the order total in sar to check if the order can be created
+1. Enter the number of people and total in SAR.
 
-2. put in each person's item total and the delivery fee to see what each person pays
+2. Check each person's share with delivery split.
 
-3. if someone leaves the order, check the new total to see if it stays ready or goes on hold
+3. Check if the order stays ready or goes on hold if someone leaves.
 
 ## How to add a change
 
-1. make a new branch from an issue with your name and what you are working on
+1. Make a new branch.
 
-2. commit your changes with a clear message and open a pull request using the template
+2. Open a pull request.
 
-3. review the changes and merge the pull request into main
+3. Review and merge into main.
 
 ## Team
 
-- Abdulrahman (aaaia4455) - Product Owner, Software Developer, QA Tester, QA Engineer
+- Abdulrahman (aaaia4455)
